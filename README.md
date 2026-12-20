@@ -27,7 +27,7 @@ I enjoy exploring new technologies, solving problems, and developing projects th
 <h2>🌐 Socials</h2>
 
 <p align="center">
-  <a href="YOUR_FACEBOOK_PROFILE_LINK">
+  <a href="https://www.facebook.com/nishant.sah.72">
     <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
   </a>
   <a href="https://www.linkedin.com/in/nishant-sah72">
@@ -80,17 +80,16 @@ I enjoy exploring new technologies, solving problems, and developing projects th
 </p>
 
 
-
-<h2 align="center">📈 Contribution Activity</h2>
+## 📈 Contribution Activity
 
 <p align="center">
-  <a href="https://github.com/nishantsah72">
-    <img
-      src="https://github-readme-activity-graph.vercel.app/graph?username=nishantsah72&bg_color=0d1117&color=9f7aea&line=00d9ff&point=ffffff&area=true&hide_border=true&custom_title=Nishant's%20Contribution%20Graph"
-      width="100%"
-    />
-  </a>
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=nishantsah72&theme=react-dark&hide_border=true&area=true"
+    width="100%"
+    alt="Nishant's GitHub Activity Graph"
+  />
 </p>
+
 
 
 
