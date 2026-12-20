@@ -23,16 +23,61 @@ I enjoy exploring new technologies, solving problems, and developing projects th
 - **Web:** HTML, CSS
 - **Tools:** Git, GitHub, Power BI
 
-### 🌐 Connect With Me
+
+<h2>🌐 Socials</h2>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/nishant-sah72">
-    LinkedIn
+  <a href="YOUR_FACEBOOK_PROFILE_LINK">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
   </a>
-  |
-  <a href="https://github.com/nishantsah72">
-    GitHub
+  <a href="https://www.linkedin.com/in/nishant-sah72">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 </p>
+
+
+<h2>💻 Tech Stack</h2>
+
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=c,python"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=html,css"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Database</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=mysql,postgres"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Tools</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=vscode,github,git"/>
+    </td>
+  </tr>
+</table>
+
+
+
+<h2>📊 GitHub Stats</h2>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=nishantsah72&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nishantsah72&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nishantsah72&theme=tokyonight&hide_border=true"/>
+</p>
+
 
 
