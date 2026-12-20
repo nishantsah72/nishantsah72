@@ -81,3 +81,16 @@ I enjoy exploring new technologies, solving problems, and developing projects th
 
 
 
+<h2 align="center">📈 Contribution Activity</h2>
+
+<p align="center">
+  <a href="https://github.com/nishantsah72">
+    <img
+      src="https://github-readme-activity-graph.vercel.app/graph?username=nishantsah72&bg_color=0d1117&color=9f7aea&line=00d9ff&point=ffffff&area=true&hide_border=true&custom_title=Nishant's%20Contribution%20Graph"
+      width="100%"
+    />
+  </a>
+</p>
+
+
+
