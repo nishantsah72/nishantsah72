@@ -1,16 +1,40 @@
-## Hi there 👋
 
-<!--
-**nishantsah72/nishantsah72** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# Hey there! 👋 I'm Nishant Sah
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Student Developer | B.Tech CSE | AI & Technology Enthusiast
+
+</div>
+
+I'm a Computer Science Engineering student passionate about programming, technology, and building practical projects.
+
+I enjoy exploring new technologies, solving problems, and developing projects that help me improve my technical skills.
+
+### 🚀 My Interests
+
+- Artificial Intelligence & Machine Learning
+- Web Development
+- Data Analytics
+- Programming and Problem Solving
+- Learning New Technologies
+
+### 🛠️ Technical Skills
+
+- **Languages:** C, Python, SQL
+- **Web:** HTML, CSS
+- **Tools:** Git, GitHub, Power BI
+
+### 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/nishant-sah72">
+    LinkedIn
+  </a>
+  |
+  <a href="https://github.com/nishantsah72">
+    GitHub
+  </a>
+</p>
+
+
